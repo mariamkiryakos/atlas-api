@@ -1,0 +1,13 @@
+{
+  "name": "atlas-api",
+  "version": "1.0.0",
+  "description": "Reusable demo API for P1AIC client_credentials and scope-based auth",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
